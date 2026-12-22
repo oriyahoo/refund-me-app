@@ -4,6 +4,15 @@ Each version is published as `ghcr.io/oriyahoo/refund-me:<version>` (and `:lates
 upgrade: `docker compose pull && docker compose up -d` in your `refund-me` folder. Database
 changes apply themselves on start; take a backup first.
 
+## 0.3.8
+
+- **Dates on a phone.** On the review screen the date field opens the phone's number pad, which
+  has no "/", so a date couldn't be changed there. The slashes now go in by themselves as you
+  type the digits: `02112026` becomes `02/11/2026`. Backspace goes past them, and a date typed
+  with its own separators (`2/11/26`, `5.11.2026`) is kept as typed.
+- **Scan receipt opens the choices.** The phone's Scan receipt button now opens the upload page,
+  where you choose Camera, Gallery or Files, instead of the camera straight away.
+
 ## 0.3.7
 
 - **The app tells you when a new version is out.** Twice a day the server asks GitHub's releases
