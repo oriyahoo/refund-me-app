@@ -4,6 +4,19 @@ Each version is published as `ghcr.io/oriyahoo/refund-me:<version>` (and `:lates
 upgrade: `docker compose pull && docker compose up -d` in your `refund-me` folder. Database
 changes apply themselves on start; take a backup first.
 
+## 0.3.9
+
+- **Choose which receipts a month's reports hold.** Admin → Policies has a new setting, "Monthly
+  reports and exports", for accountants and admins. By receipt date, the default, works as
+  before: a month has the receipts dated in it. By submission and approval date, an employee's
+  report has everything they submitted during the month, and the accounting export everything
+  approved during it, whatever the date on the receipt. Nothing changes until you switch.
+- **"Exported before" column.** With the second choice, CSV and Excel files get a last column with
+  the day a receipt was last in a company export. Check it in the first files after switching: a
+  receipt you already exported under its own month can come up again.
+- **Security updates.** Node 22.24.0 and newer versions of five packages, with fixes for known
+  vulnerabilities.
+
 ## 0.3.8
 
 - **Dates on a phone.** On the review screen the date field opens the phone's number pad, which

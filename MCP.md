@@ -99,7 +99,7 @@ Each person sees only the tools their role allows. A read-only token gets the lo
 | `approve_expense` | accounting | Approve one expense (a preview first, then `confirm` with its `version`) |
 | `remind_everyone` | accounting | Email everyone about a month (`confirm`) |
 | `close_month`, `reopen_month` | accounting | Close or reopen a month (`confirm`). Closing is refused while anything in the month waits for a decision; drafts and returned expenses still in it move to the current month |
-| `export_month` | accounting (token that may write) | A month as a file, the app's own export: the company's approved expenses (csv, xlsx; `include: "waiting"` adds the undecided), or one person's (`personId`: csv, xlsx, or pdf, their monthly report). The answer is a one-time download link, not the file: a GET shows a page with a Download button, a POST returns the file |
+| `export_month` | accounting (token that may write) | A month as a file, the app's own export: the company's approved expenses (csv, xlsx; `include: "waiting"` adds the undecided), or one person's (`personId`: csv, xlsx, or pdf, their monthly report). Which receipts count in the month is set in Admin → Policies (by receipt date, or by when they were submitted or approved). The answer is a one-time download link, not the file: a GET shows a page with a Download button, a POST returns the file |
 | `list_people` | accounting, admins | People, roles, departments, managers, last sign-in |
 | `company_settings` | accounting, admins | Approval flow, due day, departments, expense types |
 | `spending_report` | accounting, admins | Totals by month, type, department or person |
